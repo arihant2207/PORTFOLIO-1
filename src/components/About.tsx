@@ -58,16 +58,13 @@ export default function About() {
             className="lg:col-span-6 space-y-6 text-[#CBD5E1] leading-relaxed text-sm sm:text-base font-medium"
           >
             <p>
-              I'm Arihant Jain, a B.Tech IT student at Silver Oak University with a strong interest in AI/ML and full-stack development.
+              I&apos;m an Information Technology undergraduate at Silver Oak University with a strong interest in Artificial Intelligence, Machine Learning, and software development.
             </p>
             <p>
-              I enjoy building practical software that combines intelligent systems with clean user experiences. My projects range from AI-powered resume optimization and sentiment analysis to geospatial analytics and financial advisory applications.
+              I enjoy learning how technology works, exploring new ideas, and building solutions that combine analytical thinking with practical problem-solving. I&apos;m particularly interested in applied machine learning, data analysis, NLP, and developing intelligent software systems.
             </p>
             <p>
-              Through hackathons, certifications, and hands-on development, I've worked with technologies like Python, React, TypeScript, NLP, REST APIs, AWS, and Google Cloud.
-            </p>
-            <p>
-              My goal is simple: build useful products, learn continuously, and solve real-world problems through technology.
+              I believe in continuous learning, strengthening my technical fundamentals, and improving through hands-on experience. My goal is to become a skilled engineer who builds meaningful technology and solves real-world problems.
             </p>
           </motion.div>
 

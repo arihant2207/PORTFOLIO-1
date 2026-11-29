@@ -1,25 +1,44 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { Layers, Terminal, BrainCircuit, Cloud, Wrench } from 'lucide-react';
+import { Layers, Terminal, BrainCircuit, Workflow, Cloud, Wrench } from 'lucide-react';
 
 const SKILLS_DATA = [
   {
     category: 'Languages',
     icon: Terminal,
-    skills: ['Python', 'JavaScript', 'TypeScript'],
+    skills: ['Python', 'JavaScript', 'TypeScript', 'C', 'C++', 'SQL'],
     accent: 'orange',
   },
   {
     category: 'Frontend',
     icon: Layers,
-    skills: ['React.js', 'Tailwind CSS', 'HTML/CSS'],
+    skills: ['React.js', 'Next.js', 'Tailwind CSS', 'HTML/CSS'],
     accent: 'orange',
   },
   {
     category: 'AI & Machine Learning',
     icon: BrainCircuit,
-    skills: ['NLP', 'TensorFlow', 'Hugging Face', 'Machine Learning', 'Data Analysis'],
+    skills: [
+      'NLP',
+      'TensorFlow',
+      'PyTorch',
+      'Scikit-learn',
+      'Hugging Face',
+      'LLMs',
+      'Machine Learning',
+      'Deep Learning',
+      'Data Analysis',
+      'Fine-tuning',
+      'Prompt Engineering',
+      'OOP',
+    ],
+    accent: 'orange',
+  },
+  {
+    category: 'Frameworks & Orchestration',
+    icon: Workflow,
+    skills: ['React', 'FastAPI', 'Flask', 'LangChain', 'LangGraph', 'REST API Design'],
     accent: 'orange',
   },
   {
@@ -31,7 +50,7 @@ const SKILLS_DATA = [
   {
     category: 'Developer Tools',
     icon: Wrench,
-    skills: ['Git', 'GitHub', 'VS Code'],
+    skills: ['Git', 'GitHub', 'VS Code', 'Docker'],
     accent: 'orange',
   },
 ];
@@ -105,19 +124,10 @@ export default function Skills() {
           viewport={{ once: true, margin: '-100px' }}
           className="grid grid-cols-1 md:grid-cols-6 gap-6"
         >
-          {SKILLS_DATA.map((group, idx) => {
+          {SKILLS_DATA.map((group) => {
             const IconComponent = group.icon;
-            const colSpan = idx < 3 
-              ? 'md:col-span-3 lg:col-span-2' 
-              : (idx === 4 ? 'md:col-span-6 lg:col-span-3' : 'md:col-span-3 lg:col-span-3');
-            
-            // Positioning overrides for specific card badges as requested by user
-            let badgeContainerClass = "flex flex-wrap justify-center gap-2 mt-auto relative z-10";
-            if (group.category === 'Languages' || group.category === 'Frontend') {
-              badgeContainerClass += " -translate-y-2";
-            } else if (group.category === 'Cloud Infrastructure' || group.category === 'Developer Tools') {
-              badgeContainerClass += " translate-x-2.5";
-            }
+            const colSpan = 'md:col-span-3 lg:col-span-2';
+            const badgeContainerClass = 'flex flex-wrap justify-center gap-2 mt-auto relative z-10';
 
             return (
               <motion.div

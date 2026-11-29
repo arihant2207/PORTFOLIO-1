@@ -8,8 +8,35 @@ const PROJECTS_DATA = [
     id: 1,
     title: 'GeoVision',
     subtitle: 'AI-Powered Geospatial Analytics Platform',
-    description: 'A full-stack geospatial analytics web app for visualizing location-based data. Integrated AI-driven location scoring, recommendations, and interactive chatbot features powered by REST APIs.',
-    tech: ['React', 'TypeScript', 'Tailwind CSS', 'Leaflet.js', 'OpenStreetMap', 'REST APIs'],
+    description:
+      'GeoVision is an AI-powered geospatial analytics prototype developed to support data-driven location assessment and decision-making.\n\nThe platform processes location-based datasets and transforms geographic and business-related features into structured insights. It helps users evaluate and compare locations through scoring, ranking, and similarity analysis.\n\nMy contributions included developing Python-based data-processing workflows, building backend APIs using FastAPI, implementing scoring and comparison logic, and working on interactive map-based visualizations.\n\nI also collaborated with a three-member hackathon team to develop and deliver the working prototype under strict deadlines.',
+    contributions: [
+      {
+        title: 'Geospatial Data Processing',
+        detail: 'Processed location-based datasets to generate structured information.',
+      },
+      {
+        title: 'Scoring & Ranking',
+        detail: 'Implemented logic to evaluate and rank locations using geographic and business-related features.',
+      },
+      {
+        title: 'Similarity Analysis',
+        detail: 'Developed functionality to compare locations based on relevant attributes.',
+      },
+      {
+        title: 'Backend Development',
+        detail: 'Worked on Python and FastAPI-based backend functionality.',
+      },
+      {
+        title: 'Interactive Visualization',
+        detail: 'Contributed to map-based visualizations for presenting location insights.',
+      },
+      {
+        title: 'Team Collaboration',
+        detail: 'Worked with a three-member team to deliver the prototype.',
+      },
+    ],
+    tech: ['Python', 'FastAPI', 'Geospatial Data', 'Data Analysis', 'Interactive Maps'],
     github: 'https://github.com/arihant2207/GeoVision',
     accent: 'orange',
     visual: 'geovision',
@@ -126,6 +153,25 @@ export default function Projects() {
                       <p className="whitespace-pre-line text-[#CBD5E1] text-sm sm:text-base leading-relaxed mb-6 font-medium">
                         {project.description}
                       </p>
+
+                      {project.contributions && project.contributions.length > 0 && (
+                        <div className="mb-6">
+                          <h5 className="text-[11px] font-mono font-bold tracking-widest uppercase text-orange-primary mb-3">
+                            KEY CONTRIBUTIONS
+                          </h5>
+                          <ul className="space-y-2 text-[#CBD5E1] text-xs sm:text-sm leading-relaxed">
+                            {project.contributions.map((item) => (
+                              <li key={item.title} className="flex items-start gap-2.5">
+                                <span className="mt-1.5 w-1.5 h-1.5 rounded-full bg-orange-primary shrink-0" />
+                                <span>
+                                  <strong className="text-[#F8FAFC] font-semibold">{item.title}:</strong>{' '}
+                                  {item.detail}
+                                </span>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      )}
 
                       {/* Tech stack tags */}
                       <div className="flex flex-wrap gap-2 mb-8">
